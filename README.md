@@ -16,11 +16,9 @@ Uma aplicação robusta de gerenciamento de tarefas desenvolvida em **React**, e
 Siga os passos abaixo para rodar a aplicação localmente no seu computador:
 
 1. Clone o repositório para a sua máquina:
+git clone [https://github.com/wergiley/aplicacao-de-tarefas.git](https://github.com/wergiley/aplicacao-de-tarefas.git)
 
-   ```bash
-
-   git clone [https://github.com/wergiley/aplicacao-de-tarefas.git](https://github.com/wergiley/aplicacao-de-tarefas.git)
-
+```bash
 Acesse a pasta do projeto:
 
 Bash
@@ -37,6 +35,7 @@ npm start
 O navegador abrirá automaticamente no endereço local.
 
 📂 Estrutura de Pastas Principal
+
 Plaintext
 src/
 ├── context/
